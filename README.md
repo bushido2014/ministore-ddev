@@ -18,7 +18,7 @@ A Drupal 11 e-commerce project with a custom theme inspired by the [MiniStore te
 
 ## Tech Stack
 
-- **CMS:** Drupal 11
+- **Drupal:** Drupal 11
 - **E-commerce:** Drupal Commerce 3
 - **Frontend:** HTML5, CSS3, JavaScript
 - **Backend:** PHP
