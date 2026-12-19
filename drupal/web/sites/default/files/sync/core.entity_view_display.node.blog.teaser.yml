@@ -11,7 +11,7 @@ dependencies:
     - node.type.blog
   module:
     - svg_image
-    - text
+    - text_with_summary
     - user
 id: node.blog.teaser
 targetEntityType: node

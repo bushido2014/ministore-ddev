@@ -13,7 +13,7 @@ dependencies:
     - commerce
     - media_library
     - path
-    - text
+    - text_with_summary
 id: commerce_product.phone.default
 targetEntityType: commerce_product
 bundle: phone

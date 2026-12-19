@@ -8,7 +8,7 @@ dependencies:
   module:
     - commerce
     - path
-    - text
+    - text_with_summary
 id: commerce_product.ministore_product.default
 targetEntityType: commerce_product
 bundle: ministore_product

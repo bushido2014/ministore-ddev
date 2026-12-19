@@ -11,7 +11,7 @@ dependencies:
   module:
     - path
     - svg_image
-    - text
+    - text_with_summary
 id: node.blog.default
 targetEntityType: node
 bundle: blog

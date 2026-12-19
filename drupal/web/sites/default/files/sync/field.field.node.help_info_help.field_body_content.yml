@@ -7,7 +7,7 @@ dependencies:
     - filter.format.full_html
     - node.type.help_info_help
   module:
-    - text
+    - text_with_summary
 id: node.help_info_help.field_body_content
 field_name: field_body_content
 entity_type: node

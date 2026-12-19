@@ -7,7 +7,7 @@ dependencies:
     - field.field.user.user.user_picture
     - image.style.thumbnail
   module:
-    - image
+    - svg_image
     - user
 _core:
   default_config_hash: mZLyuWM9CQx2ZJVqFGSbzgFnHzudVbHBYmdU256A5Wk
@@ -32,4 +32,5 @@ content:
     region: content
 hidden:
   commerce_remote_id: true
+  created: true
   customer_profiles: true

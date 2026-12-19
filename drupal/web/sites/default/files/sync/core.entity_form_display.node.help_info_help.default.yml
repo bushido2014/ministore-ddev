@@ -7,7 +7,7 @@ dependencies:
     - node.type.help_info_help
   module:
     - path
-    - text
+    - text_with_summary
 id: node.help_info_help.default
 targetEntityType: node
 bundle: help_info_help

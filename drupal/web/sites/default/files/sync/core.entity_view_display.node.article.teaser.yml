@@ -11,8 +11,8 @@ dependencies:
     - image.style.medium
     - node.type.article
   module:
-    - image
-    - text
+    - svg_image
+    - text_with_summary
     - user
 _core:
   default_config_hash: O8PxzfG8DOHHRu6M23kwR6TDPq_MNfYQ10Mp367ICUQ
